@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Weather Dashboard</title>
+ <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>Weather Dashboard</h1>
+        <form method="GET" action="/">
+            <input
+                type="text"
+                name="city"
+                placeholder="Search for a city..."
+                value="{{ city }}"
+            >
+            <button type="submit">Check Weather</button>
+        </form>
+
+    </div>
+</body>
+</html>
