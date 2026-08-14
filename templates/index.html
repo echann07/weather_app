@@ -17,7 +17,31 @@
             >
             <button type="submit">Check Weather</button>
         </form>
+        {% if error %}
+            <div class="error">{{ error }}</div>
+        {% endif %}
 
+        {% if weather %}
+            <div class="result">
+                <span class="emoji">{{ weather.emoji }}</span>
+                <h2>{{ city | title }}</h2>
+                <p class="description">{{ weather.description }}</p>
+                <p class="temp">{{ weather.temp }}&deg;F</p>
+                <p class="feels-like">Feels like {{ weather.feels_like }}
+        &deg;F</p>
+
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-label">Humidity</span>
+                        <span class="stat-value">{{ weather.humidity }}%</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Wind Speed</span>
+                        <span class="stat-value">{{ weather.wind }} mph</span>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
     </div>
 </body>
 </html>
